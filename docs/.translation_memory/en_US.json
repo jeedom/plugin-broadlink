@@ -42,6 +42,7 @@
     "Jeedom v4.4.8 requis": "Jeedom v4.4.8 required",
     "Jeedom v4.5 requis": "Jeedom v4.5 required",
     "Lancer l’apprentissage via l’appli en premier": "Start the setup process using the app first",
+    "Les équipements désactivés ne sont plus interrogés par le démon": "Disabled devices are no longer queried by the daemon",
     "Mise à jour du script de dépendances suite au changement cryptography": "Update of the dependencies script following the cryptography change",
     "Modernisation de l'interface": "Interface modernization",
     "Nouvelle présentation de la liste des objets": "New presentation of the list of objects",
