@@ -42,6 +42,7 @@
     "Jeedom v4.4.8 requis": "Se requiere Jeedom v4.4.8",
     "Jeedom v4.5 requis": "Se requiere Jeedom v4.5",
     "Lancer l’apprentissage via l’appli en premier": "Iniciar primero el aprendizaje a través de la aplicación",
+    "Les équipements désactivés ne sont plus interrogés par le démon": "El demonio ya no consulta los dispositivos desactivados",
     "Mise à jour du script de dépendances suite au changement cryptography": "Actualización del script de dependencias tras el cambio de criptografía",
     "Modernisation de l'interface": "Modernización de la interfaz",
     "Nouvelle présentation de la liste des objets": "Nueva presentación de la lista de objetos",
